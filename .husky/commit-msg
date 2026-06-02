@@ -1,1 +1,2 @@
-echo 'npx --no -- commitlint --edit "$1"' > .husky/commit-msg
+#!/usr/bin/env sh
+npx --no -- commitlint --edit "$1"
